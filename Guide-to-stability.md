@@ -66,8 +66,7 @@ Do not worry, the actual icons look much better.
 
 Press F2 or click on the '$' Icon to enter the renamed Interior Advisor Screen (was Financial Advisor).
 
-stabstars.jpg
-
+![stability stars](images/stabstars.jpg)
 
 Near the bottom of the screen you will see the Stabilty level which will have one of the following descriptions:
 
