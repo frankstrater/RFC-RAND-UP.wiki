@@ -62,7 +62,7 @@ On the main screen in the score list, next to each civ you will see one of three
 
 Do not worry, the actual icons look much better.
 
-![stability icons](https://web.archive.org/web/20110917061909im_/http://img102.imageshack.us/img102/1592/examplegd4.png)
+![stability icons](images/examplegd4.png)
 
 Press F2 or click on the '$' Icon to enter the renamed Interior Advisor Screen (was Financial Advisor).
 
