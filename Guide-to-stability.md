@@ -1,5 +1,3 @@
-# Rhye's and Fall of Civilization guide to stability
-
 ## Introduction
 
 ### What is stability?
